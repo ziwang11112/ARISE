@@ -114,7 +114,7 @@ You must have a working LaTeX toolchain (pdflatex, bibtex).
 sudo apt install texlive-full
 ```
 ## Configuration
-Updated the API_KEY for LLMS in .env file with the following content:
+Copy `ARISE_Source_Code/.env.example` to `ARISE_Source_Code/.env` on your machine. Add your own API keys to the local copy and leave unused provider keys blank. Keep the example free of credentials. The following settings illustrate the configuration.
 
 SERPER_API_KEY=YOUR_SERPER_API_KEY
 PAPER_COUNT=15                # Number of papers per topic
